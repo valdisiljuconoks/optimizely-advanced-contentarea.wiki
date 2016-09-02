@@ -52,12 +52,12 @@ In this case `Model` is needed because we need to access original `ContentAreaIt
 
 By referencing this small new package - as expected - editors are able to use display options also for form elements in on-page edit mode:
 
-![](https://jzrb8q.bn1304.livefilestore.com/y3pfHuuC2pgZjP6Y8OOWD6ltL8G2AmuyGiDEacYuPRNvejEn-mm_-_55CFrkQKN5Ph-XHdLvD4ZGf604oEjzTL0hE2Xijg5R208lkWSLLO_q9R3eqbxvLcw9TwcW4uYZGaYfUJH5dgSwd-eVXDt_3YuGw-R8W8bqwr-ERALBuhJeMU/2016-09-02_12-37-35.png?psid=1)
+<a href="https://jzrb8q.bn1304.livefilestore.com/y3pfHuuC2pgZjP6Y8OOWD6ltL8G2AmuyGiDEacYuPRNvejEn-mm_-_55CFrkQKN5Ph-XHdLvD4ZGf604oEjzTL0hE2Xijg5R208lkWSLLO_q9R3eqbxvLcw9TwcW4uYZGaYfUJH5dgSwd-eVXDt_3YuGw-R8W8bqwr-ERALBuhJeMU/2016-09-02_12-37-35.png?psid=1" target="_blank">![](https://jzrb8q.bn1304.livefilestore.com/y3pfHuuC2pgZjP6Y8OOWD6ltL8G2AmuyGiDEacYuPRNvejEn-mm_-_55CFrkQKN5Ph-XHdLvD4ZGf604oEjzTL0hE2Xijg5R208lkWSLLO_q9R3eqbxvLcw9TwcW4uYZGaYfUJH5dgSwd-eVXDt_3YuGw-R8W8bqwr-ERALBuhJeMU/2016-09-02_12-37-35.png?psid=1)</a>
 
 
 The following markup for this particular form element will be something like this:
 
-![](https://jzrb8q.bn1304.livefilestore.com/y3piDN3_lBJJl-gzRaxBVA8Sk1TRBZ0zXzxKoLRd0ypw_AUapS7CypIuJCBj4N7o7SVweTYJ2QZvxDShUSJo4beD4r2TEswv6NDXivDEpbqcakrjRZXsc5rcKF6kpiVktgUUtivcbuH977VojhALE9JoDipG8sFKKHh1FlPADsxmas/2016-09-02_12-43-55.png?psid=1)
+<a href="https://jzrb8q.bn1304.livefilestore.com/y3piDN3_lBJJl-gzRaxBVA8Sk1TRBZ0zXzxKoLRd0ypw_AUapS7CypIuJCBj4N7o7SVweTYJ2QZvxDShUSJo4beD4r2TEswv6NDXivDEpbqcakrjRZXsc5rcKF6kpiVktgUUtivcbuH977VojhALE9JoDipG8sFKKHh1FlPADsxmas/2016-09-02_12-43-55.png?psid=1" target="_blank">![](https://jzrb8q.bn1304.livefilestore.com/y3piDN3_lBJJl-gzRaxBVA8Sk1TRBZ0zXzxKoLRd0ypw_AUapS7CypIuJCBj4N7o7SVweTYJ2QZvxDShUSJo4beD4r2TEswv6NDXivDEpbqcakrjRZXsc5rcKF6kpiVktgUUtivcbuH977VojhALE9JoDipG8sFKKHh1FlPADsxmas/2016-09-02_12-43-55.png?psid=1)</a>
 
 If you have any issues, problems or feedback - please, leave it on [GitHub repo](https://github.com/valdisiljuconoks/EPiBootstrapArea/issues).
 <br/>
