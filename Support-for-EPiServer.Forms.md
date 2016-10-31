@@ -57,7 +57,7 @@ By referencing this small new package - as expected - editors are able to use di
 
 The following markup for this particular form element will be something like this:
 
-<a href="https://jzrb8q.bn1304.livefilestore.com/y3piDN3_lBJJl-gzRaxBVA8Sk1TRBZ0zXzxKoLRd0ypw_AUapS7CypIuJCBj4N7o7SVweTYJ2QZvxDShUSJo4beD4r2TEswv6NDXivDEpbqcakrjRZXsc5rcKF6kpiVktgUUtivcbuH977VojhALE9JoDipG8sFKKHh1FlPADsxmas/2016-09-02_12-43-55.png?psid=1" target="_blank">![](https://jzrb8q.bn1304.livefilestore.com/y3piDN3_lBJJl-gzRaxBVA8Sk1TRBZ0zXzxKoLRd0ypw_AUapS7CypIuJCBj4N7o7SVweTYJ2QZvxDShUSJo4beD4r2TEswv6NDXivDEpbqcakrjRZXsc5rcKF6kpiVktgUUtivcbuH977VojhALE9JoDipG8sFKKHh1FlPADsxmas/2016-09-02_12-43-55.png?psid=1)</a>
+<a href="http://blog.tech-fellow.net/content/images/2016/08/2016-08-31_11-52-33.png" target="_blank">![](http://blog.tech-fellow.net/content/images/2016/08/2016-08-31_11-52-33.png)</a>
 
 If you have any issues, problems or feedback - please, leave it on [GitHub repo](https://github.com/valdisiljuconoks/EPiBootstrapArea/issues).
 <br/>
