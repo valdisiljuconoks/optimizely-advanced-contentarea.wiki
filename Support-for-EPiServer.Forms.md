@@ -52,12 +52,12 @@ In this case `Model` is needed because we need to access original `ContentAreaIt
 
 By referencing this small new package - as expected - editors are able to use display options also for form elements in on-page edit mode:
 
-<a href="https://jzrb8q.bn1304.livefilestore.com/y3pfHuuC2pgZjP6Y8OOWD6ltL8G2AmuyGiDEacYuPRNvejEn-mm_-_55CFrkQKN5Ph-XHdLvD4ZGf604oEjzTL0hE2Xijg5R208lkWSLLO_q9R3eqbxvLcw9TwcW4uYZGaYfUJH5dgSwd-eVXDt_3YuGw-R8W8bqwr-ERALBuhJeMU/2016-09-02_12-37-35.png?psid=1" target="_blank">![](https://jzrb8q.bn1304.livefilestore.com/y3pfHuuC2pgZjP6Y8OOWD6ltL8G2AmuyGiDEacYuPRNvejEn-mm_-_55CFrkQKN5Ph-XHdLvD4ZGf604oEjzTL0hE2Xijg5R208lkWSLLO_q9R3eqbxvLcw9TwcW4uYZGaYfUJH5dgSwd-eVXDt_3YuGw-R8W8bqwr-ERALBuhJeMU/2016-09-02_12-37-35.png?psid=1)</a>
+<a href="http://blog.tech-fellow.net/content/images/2016/09/2016-09-02_12-37-35.png" target="_blank">![](http://blog.tech-fellow.net/content/images/2016/09/2016-09-02_12-37-35.png)</a>
 
 
 The following markup for this particular form element will be something like this:
 
-<a href="http://blog.tech-fellow.net/content/images/2016/08/2016-08-31_11-52-33.png" target="_blank">![](http://blog.tech-fellow.net/content/images/2016/08/2016-08-31_11-52-33.png)</a>
+<a href="http://blog.tech-fellow.net/content/images/2016/09/2016-09-02_12-43-55.png" target="_blank">![](http://blog.tech-fellow.net/content/images/2016/09/2016-09-02_12-43-55.png)</a>
 
 If you have any issues, problems or feedback - please, leave it on [GitHub repo](https://github.com/valdisiljuconoks/EPiBootstrapArea/issues).
 <br/>
